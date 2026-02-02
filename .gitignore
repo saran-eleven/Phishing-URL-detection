@@ -1,0 +1,8 @@
+# Ignore dataset
+malicious_phish_cleaned.csv
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python cache
+__pycache__/
